@@ -1,16 +1,16 @@
-## Hi there 👋
+### hi, i'm tina
 
-<!--
-**Tinacooking/Tinacooking** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+builder. learning by shipping. currently exploring perp DEX market structure on Solana.
 
-Here are some ideas to get you started:
+#### what i'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[pacifica-smart-entry](https://github.com/Tinacooking/pacifica-smart-entry)** — a small agent that opens BTC-PERP positions on Pacifica using the right order type for current market state
+- writing about it — *Trade Smarter on Pacifica: Start With Your Order Type* (coming soon)
+
+#### contact
+
+- x / twitter — [@tinacooking](https://x.com/tinacooking)
+
+---
+
+> *every order type is a different intention. pick the intention first, then place the order.*
